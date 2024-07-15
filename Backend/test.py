@@ -16,6 +16,8 @@ from options.test_options import TestOptions
 from util.visualizer import Visualizer
 
 
+import utils.transport
+import utils.session
 def run(verbose=False):
     opt = TestOptions().parse(verbose)
 
